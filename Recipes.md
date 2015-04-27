@@ -1,0 +1,1 @@
+Protagonist allows you to use it how you like. However, there are a few patterns of use that might be helpful for a broad set of creators. Please add any you come up with here.
